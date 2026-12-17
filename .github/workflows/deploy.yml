@@ -18,14 +18,28 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # full history, so page dates are right
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Install dependencies
         run: npm ci
+      - name: Point local plugins at this checkout
+        run: |
+          node -e '
+          const fs = require("fs"), path = require("path");
+          const file = "quartz.lock.json";
+          const lock = JSON.parse(fs.readFileSync(file, "utf8"));
+          for (const [name, entry] of Object.entries(lock.plugins ?? {})) {
+            if (entry.commit !== "local") continue;
+            const rel = /^\.\.?\//.test(entry.source ?? "") ? entry.source : path.join("plugins", name);
+            entry.resolved = path.resolve(rel);
+            console.log(`${name} -> ${entry.resolved}`);
+          }
+          fs.writeFileSync(file, JSON.stringify(lock, null, 2) + "\n");
+          '
       - name: Install Quartz plugins
         run: npx quartz plugin install # required in v5, before build
       - name: Build Quartz
@@ -43,4 +57,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v7
