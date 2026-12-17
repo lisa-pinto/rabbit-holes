@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "cardlink": {
+      "source": "./plugins/cardlink",
+      "resolved": "C:\\Users\\lisam\\Documents\\rabbit-holes\\plugins\\cardlink",
+      "commit": "local",
+      "installedAt": "2026-12-17T12:25:58.376Z"
+    },
+    "connected-topics": {
+      "source": "./plugins/connected-topics",
+      "resolved": "C:\\Users\\lisam\\Documents\\rabbit-holes\\plugins\\connected-topics",
+      "commit": "local",
+      "installedAt": "2026-12-17T13:25:59.657Z"
+    }
+  }
+}
