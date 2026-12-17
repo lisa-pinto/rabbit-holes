@@ -126,3 +126,14 @@ article img:not(.cardlink-favicon):not(.cardlink-thumb img) {
 a.internal.tag-link::before {
   content: none;
 }
+
+// Cover image above the site title
+.page-title::before {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 0.75rem;
+  background: url("./content/assets/downloaded/cover-image.jpg") center / cover no-repeat;
+  border-radius: 8px;
+}
