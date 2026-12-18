@@ -28,5 +28,5 @@ image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve
 
 ### Applications
 
-![]()
+
 

@@ -12,5 +12,5 @@ Writing this repo
 
 ### Applications
 
-![]()
+
 

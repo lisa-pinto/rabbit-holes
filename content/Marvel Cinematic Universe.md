@@ -22,7 +22,7 @@ title: "Countdown to Avengers: Doomsday Official Podcast"
 description: "Iman Vellani and Frank Alvarez host a rewatch of films from the Marvel Cinematic Universe, working their way to “Avengers: Doomsday.” Together, they revisit ..."
 host: www.youtube.com
 favicon: https://www.youtube.com/s/desktop/f89a5dbe/img/favicon_32x32.png
-image: https://i.ytimg.com/pl_c/PLPZ9ZDagBX0U/studio_square_thumbnail.jpg?sqp=CPqTj9kG-oaymwEICPABEPABSFqi85f_AwYIodC91AY=&rs=AOn4CLBlAgiUcWH9mPaG5F4SUynf8LQT7w&days_since_epoch=20804
+image: https://cdn.marvel.com/content/2x/countdown-to-avengers-doomsday-official-podcast-announcement-article-card-2.webp
 ```
 
 

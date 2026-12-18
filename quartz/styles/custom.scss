@@ -72,6 +72,7 @@ a.cardlink {
     height: 100%;
     margin: 0;
     object-fit: cover;
+    object-position: top;   // new: keep the top of the image, crop the bottom
     border-radius: 0;
   }
 }
@@ -131,9 +132,19 @@ a.internal.tag-link::before {
 .page-title::before {
   content: "";
   display: block;
-  width: 100%;
-  aspect-ratio: 3 / 2;
+  width: 60%;
+  aspect-ratio: 1024 / 1024;   // your image's width / height in pixels
   margin-bottom: 0.75rem;
-  background: url("./content/assets/downloaded/cover-image.jpg") center / cover no-repeat;
+  background: url("./assets/downloaded/cover-image.png") center / 100% auto no-repeat;
   border-radius: 8px;
 }
+
+.left.sidebar {
+  padding-top: 2rem; // default is 6rem; smaller = higher
+}
+
+// Hide Quartz's external-link icon inside link cards
+a.cardlink .external-icon {
+  display: none !important;
+}
+

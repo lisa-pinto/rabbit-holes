@@ -45,5 +45,5 @@ image: https://assets2.cbsnewsstatic.com/hub/i/r/2019/01/26/1c2d45b1-af86-4091-b
 
 ### Applications
 
-![]()
+
 

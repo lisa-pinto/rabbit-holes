@@ -32,5 +32,5 @@ image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/
 
 ### Applications
 
-![]()
+
 
