@@ -12,7 +12,7 @@ There's something about travel stories that always got to me as a kid, I read as
 | ------------------------------------ | ------------------------------------ |
 
 ### Trail
-
+![[top.png|30]]
 ```cardlink
 url: https://dk.com/products/9780241363638-journey
 title: "Journey"

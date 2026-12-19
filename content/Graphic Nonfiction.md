@@ -1,11 +1,13 @@
 ---
 title: Comic Books
 tags:
-  - written-media
+  - writing
   - pop-culture
 date: 2026-12-16
 ---
 ### Starting Point
+
+![[top.png|30]]
 ![[file-20261217171340884.png]]
 
 ### Trail

@@ -149,9 +149,14 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
-    layout:
-      position: right
-      priority: 10
+    options:
+      localGraph:
+        depth: 2
+        showTags: true
+        removeTags: [rabbit-hole]
+        opacityScale: 5
+      globalGraph:
+        opacityScale: 5
   - source: "@quartz-community/search"
     enabled: true
     layout:

@@ -2,7 +2,7 @@
 title: Library Decimal Systems
 tags:
   - systems
-  - written-media
+  - writing
 date: 2026-12-17
 ---
 ### Starting Point

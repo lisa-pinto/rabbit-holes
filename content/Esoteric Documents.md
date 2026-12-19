@@ -2,16 +2,18 @@
 title: Esoteric Documents
 tags:
   - history
-  - written-media
+  - writing
 date: 2026-12-16
 ---
 ### Starting Point
 Notebooks are always such a good macguffin TV shows and movies. It shows some intellectual
-![[file-20261217142224348.png|300]]
 
-![[file-20261217142303799.png|600]]
+
+| ![[file-20261217142224348.png\|300]] | ![[file-20261217142303799.png\|400]] |
+| ------------------------------------ | ------------------------------------ |
 
 ### Trail
+![[top.png|30]]
 ```cardlink
 url: https://en.wikipedia.org/wiki/Voynich_manuscript
 title: "Voynich manuscript - Wikipedia"

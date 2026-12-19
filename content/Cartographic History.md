@@ -8,7 +8,7 @@ date: 2026-12-16
 
 
 ### Trail
-
+![[top.png|30]]
 ```cardlink
 url: https://www.youtube.com/playlist?list=PLP1ksaHk2cQ49hmC8BB72CFhEL3kFKJIN
 title: "Maps"

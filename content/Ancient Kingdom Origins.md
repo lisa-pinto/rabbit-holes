@@ -10,7 +10,7 @@ There's something particularly satisfying about going through a wikipedia page o
 
 ![[file-20261217173838900.png]]
 ### Trail
-
+![[top.png|30]]
 ```cardlink
 url: https://en.wikipedia.org/wiki/List_of_High_Kings_of_Ireland
 title: "List of High Kings of Ireland - Wikipedia"

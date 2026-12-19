@@ -10,7 +10,7 @@ This is actually a rabbit hole I got into through an app called Refind. Refind u
 ![[file-20261217205011339.png]]
 
 ### Trail
-
+![[top.png|30]]
 ```cardlink
 url: https://www.themarginalian.org/2012/02/07/minute-physics-pink-minus-green/
 title: "Why Pink Doesn’t Exist: An Illustrated Stop-Motion Science Explanation in 60 Seconds"
