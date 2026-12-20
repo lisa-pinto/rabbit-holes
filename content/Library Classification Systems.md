@@ -1,6 +1,8 @@
 ---
 title: Library Decimal Systems
+page-status: 🥚Starting
 tags:
+  - rabbithole
   - systems
   - writing
 date: 2026-12-17

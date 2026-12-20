@@ -1,9 +1,9 @@
 ---
-title:
-  "Metafiction"
+title: Metafiction
+page-status: 🐣 In Progress
 tags:
-date:
-  "2026-12-17"
+  - rabbithole
+date: 2026-12-17
 ---
 
 

@@ -1,11 +1,13 @@
 ---
 title: Italian Renaissance
+page-status: 🐣 In Progress
 tags:
+  - rabbithole
   - history
 date: 2026-12-17
 ---
 ### Starting Point
-
+Are you a real internet rabbithole explorer if you've not had an obsession with some part of the european renaissance era? be it the artwork, the science, the architecture, the philosophy, or  Leonardo da Vinci. Many an item from Dan Brown's works 
 
 ### Trail
 

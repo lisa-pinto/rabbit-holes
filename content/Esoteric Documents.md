@@ -1,6 +1,8 @@
 ---
 title: Esoteric Documents
+page-status: 🐣 In Progress
 tags:
+  - rabbithole
   - history
   - writing
 date: 2026-12-16

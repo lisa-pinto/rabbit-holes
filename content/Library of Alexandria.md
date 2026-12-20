@@ -1,9 +1,9 @@
 ---
-title:
-  "Library of Alexandria"
+title: Library of Alexandria
+page-status: 🥚Starting
 tags:
-date:
-  "2026-12-17"
+  - rabbithole
+date: 2026-12-17
 ---
 ### Starting Point
 

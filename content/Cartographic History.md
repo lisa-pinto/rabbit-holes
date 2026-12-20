@@ -1,6 +1,8 @@
 ---
 title: Cartographic History
+page-status:
 tags:
+  - rabbithole
   - geography
 date: 2026-12-16
 ---
@@ -19,6 +21,5 @@ image: https://i.ytimg.com/vi/9qm0Ey85AKM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFry
 ```
 ![[vine.png|40]]
 
-### Applications
 
 

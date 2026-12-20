@@ -1,6 +1,8 @@
 ---
 title: Language scripts
+page-status: 🥚Starting
 tags:
+  - rabbithole
   - language
   - history
 date: 2026-12-17

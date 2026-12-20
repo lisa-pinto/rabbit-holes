@@ -1,15 +1,13 @@
 ---
-title:
-  "{{title}}"
+title: "{{title}}"
+page-status: 
 tags:
-date:
-  "{{date}}"
+date: "{{date}}"
 ---
 ### Starting Point
 
 ### Trail
 
-### Applications
 
 
 

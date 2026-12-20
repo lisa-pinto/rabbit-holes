@@ -1,6 +1,8 @@
 ---
 title: Polymaths
+page-status: 🥚Starting
 tags:
+  - rabbithole
   - people
   - education
 date: 2026-12-17

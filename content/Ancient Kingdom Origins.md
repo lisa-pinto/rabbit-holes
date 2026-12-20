@@ -1,6 +1,8 @@
 ---
 title: Original Kings
-tags:
+page-status: 
+tags: 
+  - rabbithole
   - history
   - people
 date: 2026-12-17
@@ -34,6 +36,4 @@ host: en.wikipedia.org
 favicon: https://en.wikipedia.org/static/favicon/wikipedia.ico
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Djoser_cropped.jpg/960px-Djoser_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail
 ```
-
-### Applications
 

@@ -1,6 +1,8 @@
 ---
 title: Game Theory
+page-status: 🥚Starting
 tags:
+  - rabbithole
   - systems
 date: 2026-12-17
 ---

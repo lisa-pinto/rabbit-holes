@@ -1,6 +1,8 @@
 ---
 title: Handmade Bookmaking
+page-status: 🥚Starting
 tags:
+  - rabbithole
   - writing
 date: 2026-12-18
 ---

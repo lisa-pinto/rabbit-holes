@@ -1,9 +1,12 @@
 ---
 title: Dark Patterns
+page-status: 🐣 In Progress
 tags:
+  - rabbithole
 date: 2026-12-17
 ---
 ### Starting Point
+It's truly insane how many things are 
 
 
 ### Trail
@@ -29,7 +32,7 @@ image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/
 ```cardlink
 url: https://youtu.be/QtuFPTpiIxA?si=sJXSyO3FaaLl8MUe
 title: "Malicious Internet Design"
-description: "An ugliness is afoot.https://www.killtheinternet.ca++=++https://www.patreon.com/cjthexhttps://www.instagram.com/cjthex/http://cjthex.com/subscribeWritten & P..."
+description: "An ugliness is afoot."
 host: youtu.be
 favicon: https://www.youtube.com/s/desktop/42be73cb/img/favicon_32x32.png
 image: https://i.ytimg.com/vi/QtuFPTpiIxA/maxresdefault.jpg

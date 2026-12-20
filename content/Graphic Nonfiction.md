@@ -1,6 +1,8 @@
 ---
 title: Comic Books
+page-status: 🐓 Complete
 tags:
+  - rabbithole
   - writing
   - pop-culture
 date: 2026-12-16

@@ -1,6 +1,8 @@
 ---
 title: Proto-Indo European
-tags:
+page-status: 
+tags: 
+  - rabbithole
 date: 2026-12-17
 ---
 ### Starting Point

@@ -153,7 +153,7 @@ plugins:
       localGraph:
         depth: 2
         showTags: true
-        removeTags: [rabbit-hole]
+        removeTags: [rabbithole]
         opacityScale: 5
       globalGraph:
         opacityScale: 5

@@ -1,12 +1,14 @@
 ---
 title: Age of Exploration
+page-status: 🐣 In Progress
 tags:
+  - rabbithole
   - history
   - geography
 date: 16-12-2026
 ---
 ### Starting Point
-There's something about travel stories that always got to me as a kid, I read asterix and obelix and tintin and around the world in 80 days. The stereotypical 
+There's something about travel stories that always got to me as a kid, I read Asterix and Obelix and Tintin and around the world in 80 days. The stereotypical 
 
 | ![[file-20261217134850917.png\|400]] | ![[file-20261217135229915.png\|400]] |
 | ------------------------------------ | ------------------------------------ |
@@ -23,6 +25,5 @@ image: http://dk.com/cdn/shop/files/getfile_d0f8022d-99c8-453d-b738-fd3c02ac9455
 ```
 ![[vine.png|40]]
 
-### Applications
 
 
